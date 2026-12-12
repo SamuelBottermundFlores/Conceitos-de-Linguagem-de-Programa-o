@@ -1,0 +1,2 @@
+RAII organiza recursos.
+C++ fecha o arquivo.

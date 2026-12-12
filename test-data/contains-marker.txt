@@ -1,0 +1,3 @@
+antes do marcador
+esta linha tem #ERRO# no meio
+esta linha nao deve ser contada
