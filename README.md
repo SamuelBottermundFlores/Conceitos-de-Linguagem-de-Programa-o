@@ -1,5 +1,7 @@
 # Trabalho final — Conceitos de Linguagens de Programação
 
+Nome: Samuel Bottermund Flores
+
 Comparação de RAII em C++ e try-with-resources em Java, com processamento de arquivos textuais.
 
 ## Arquivos da entrega
@@ -38,9 +40,3 @@ java -cp build/java Main test-data/valid.txt
 O programa retorna 0 se todos os arquivos forem processados, 1 se algum falhar e 2 quando não recebe argumentos.
 
 O script compara as saídas e as grava em test-results/ ao ser executado.
-
-## Repositório
-
-[SamuelBottermundFlores/Conceitos-de-Linguagem-de-Programa-o](https://github.com/SamuelBottermundFlores/Conceitos-de-Linguagem-de-Programa-o)
-
-Trabalho individual de Samuel Bottermund Flores.
